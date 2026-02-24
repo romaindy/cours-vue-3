@@ -15,8 +15,7 @@ const checkout = ref({
 const onSubmit = () => {}
 </script>
 <template>
-  <form @submit="onSubmit()" class="max-w-3xl mx-auto my-8">
-    {{ checkout }}
+  <form @submit="onSubmit()" class="my-8">
     <h1>Votre commande</h1>
     <div class="grid grid-cols-2 gap-4">
       <div>
@@ -44,4 +43,5 @@ const onSubmit = () => {}
     <FormShipping v-if="checkout.shipToDifferentAddress" v-model="checkout.shippingAddress" />
     <input type="submit" value="Passer ma commande" />
   </form>
+  <pre>{{ checkout }}</pre>
 </template>
