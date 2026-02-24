@@ -11,7 +11,7 @@ const cartStore = useCartStore()
     <li class="bg-zinc-100 my-2 rounded-xl p-4" v-for="product in cartStore.cart" :key="product.id">
       <strong>{{ product.name }} x {{ product.quantity }}</strong>
       <strong> Prix unitaire : </strong>{{ product.price }} € <br />
-      <strong> Sous total : </strong> {{ (product.price * product.quantity).toFixed(2) }}% €
+      <strong> Sous total : </strong> {{ (product.price * product.quantity).toFixed(2) }} €
     </li>
   </ul>
 
