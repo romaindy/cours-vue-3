@@ -1,5 +1,6 @@
 import { defineStore } from 'pinia'
 import { ref, computed } from 'vue'
+import type Product from '@/types/Product'
 
 export const useCartStore = defineStore('cart', () => {
   type CartItem = Product & {
